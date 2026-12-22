@@ -1,7 +1,6 @@
 # TIGRESS public data release
 
 [<img src="https://img.shields.io/badge/DOI-10.34770%2Fackh--7y71-blue">](https://doi.org/10.34770/ackh-7y71)
-[![Jupyter Book Badge](https://jupyterbook.org/badge.svg)](https://princetonuniversity.github.io/astro-tigress/)
 
 ## Data Download
 
@@ -27,10 +26,11 @@ The python scripts and example notebooks are available at the [GitHub](https://g
 git clone git@github.com:PrincetonUniversity/astro-tigress.git
 ```
 
-For document building, we use `jupyter-book`
+For document building, we use `sphinx` with `myst-nb` (Python >= 3.13)
 
 ```sh
-PYTHONPATH=./ jupyter-book build docs
+pip install -r docs/requirements.txt
+PYTHONPATH=./ sphinx-build -b html docs docs/_build/html
 ```
 
 ## Quickstart

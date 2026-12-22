@@ -1,0 +1,15 @@
+# Documentation build (Sphinx + MyST-NB), pinned for stable CI.
+# Sphinx 9.2 is the first release that accepts docutils >= 0.23 and needs
+# Python >= 3.13. Jupyter Book 1.x is no longer used: it pins Sphinx < 8,
+# which caps docutils below 0.22.
+docutils==0.23.1
+sphinx==9.2.0
+myst-parser==5.2.1
+myst-nb==1.4.0
+sphinx-book-theme==1.4.0
+pydata-sphinx-theme==0.20.0
+sphinx-external-toc==1.1.0
+sphinxcontrib-bibtex==2.7.0
+sphinx-copybutton==0.5.2
+sphinx-togglebutton==0.4.5
+linkify-it-py==2.2.3

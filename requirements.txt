@@ -1,11 +1,8 @@
-# Keep the Sphinx-based builder compatible with docutils 0.17.1.
-jupyter-book==1.0.3
 matplotlib
 numpy
 scipy
 astropy
 pandas
-docutils==0.17.1
 yt
 xarray
 h5py
