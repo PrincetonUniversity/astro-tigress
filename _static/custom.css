@@ -1,0 +1,8 @@
+/* docutils >= 0.18 renders bibliography entries as div.citation instead of
+   dl.citation; restore the bold labels and entry spacing of the old book. */
+div.citation-list > div.citation {
+  margin-bottom: 0.75em;
+}
+div.citation-list > div.citation > span.label {
+  font-weight: bold;
+}
